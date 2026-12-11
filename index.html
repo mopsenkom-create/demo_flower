@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Бузок — квіти з доставкою по Києву</title>
+<meta name="claude:search" content="Демо інтернет-магазину квітів «Бузок» у Києві: каталог із 24 букетів і композицій, фільтри за категоріями, пошук, сортування, вибір розміру, кошик з безкоштовною доставкою від 2000 грн і оформлення замовлення. Рожево-сливовий дизайн з намальованими букетами.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#fff8f6;--ink:#2b1530;--mut:#7a6475;--card:#fff;--soft:#fbe9ec;--rose:#b83a62;--sage:#7f9a7a;--line:#efdcdc;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b0f1f;--ink:#f7e9ee;--mut:#b79fb0;--card:#27162b;--soft:#321c37;--rose:#f08ba9;--sage:#9bb995;--line:#3d2742}}
+:root[data-theme="dark"]{--bg:#1b0f1f;--ink:#f7e9ee;--mut:#b79fb0;--card:#27162b;--soft:#321c37;--rose:#f08ba9;--sage:#9bb995;--line:#3d2742}
+html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Jost,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font:italic 600 32px Cormorant Garamond,Georgia,serif;text-decoration:none}
+.nav nav{display:none;gap:26px}.nav nav a{text-decoration:none;color:var(--mut)}
+@media(min-width:720px){.nav nav{display:flex}}
+.cb{border:1.5px solid var(--ink);background:none;border-radius:999px;padding:8px 16px;display:flex;gap:8px;align-items:center}
+.cb b{background:var(--rose);color:#fff;border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:13px}
+.cb.pop b{animation:pop .4s}
+@keyframes pop{50%{transform:scale(1.5)}}
+.hero{padding:34px 0 20px}
+.hero .w{display:grid;gap:26px;align-items:center}
+@media(min-width:800px){.hero .w{grid-template-columns:1.1fr .9fr}.hero{padding:60px 0 30px}}
+h1{font:italic 600 clamp(44px,9vw,84px)/.98 Cormorant Garamond,Georgia,serif;margin:0 0 18px}
+.hero p{color:var(--mut);font-size:18px;max-width:42ch;margin:0 0 26px}
+.btn{display:inline-block;border:0;border-radius:999px;padding:15px 28px;background:var(--ink);color:var(--bg);font-weight:500;text-decoration:none}
+.btn.o{background:none;color:var(--ink);border:1.5px solid var(--ink);margin-left:8px}
+.arch{border-radius:999px 999px 28px 28px;background:linear-gradient(180deg,var(--soft),var(--card));border:1px solid var(--line);padding:30px 24px 0;max-width:420px;width:100%;justify-self:center}
+.arch svg{display:block;width:100%;transform-origin:50% 100%;animation:sway 6s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(1.8deg)}}
+@media(prefers-reduced-motion:reduce){.arch svg,.cb.pop b{animation:none}*{scroll-behavior:auto!important}}
+.facts{display:grid;gap:10px;padding:22px 0;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.facts div{padding:14px 18px;border-radius:14px;background:var(--soft);color:var(--ink)}
+h2{font:italic 600 clamp(34px,6vw,52px)/1.05 Cormorant Garamond,Georgia,serif;margin:0 0 18px}
+section{padding:36px 0}
+.tools{display:grid;gap:12px;margin-bottom:18px}
+@media(min-width:720px){.tools{grid-template-columns:1fr 220px}.tools #chips{grid-column:1/-1}}
+.tools input,.tools select,.f input,.f select,.f textarea{width:100%;padding:13px 16px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
+#chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+#chips button{flex:none;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:9px 18px}
+#chips button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr);gap:22px}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(80,20,60,.14)}
+.art{border:0;background:var(--soft);padding:10px 6px 0;display:block;width:100%}
+.art svg{display:block;width:100%}
+.ci{padding:14px 14px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.ci h3{font:italic 600 22px/1.15 Cormorant Garamond,Georgia,serif;margin:0}
+.ci p{margin:0;color:var(--mut);font-size:14px;flex:1}
+.cr{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
+.cr b{font-weight:600}
+.add{border:0;background:var(--rose);color:#fff;border-radius:999px;padding:9px 16px;font-weight:500}
+.empty{color:var(--mut);padding:30px 0}
+.dl{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.dl div{padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.dl h3{font:italic 600 26px Cormorant Garamond,serif;margin:0 0 6px}.dl p{margin:0;color:var(--mut)}
+footer{background:var(--ink);color:var(--bg);padding:36px 0 44px;margin-top:20px}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{margin-right:16px}
+.ov{position:fixed;inset:0;background:rgba(20,5,25,.5);opacity:0;pointer-events:none;transition:opacity .25s;z-index:40}
+.ov.on{opacity:1;pointer-events:auto}
+#dr{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg);z-index:50;transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
+#dr.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
+.dh h2{margin:0;font-size:34px}.dh button,.qx{border:0;background:none;font-size:22px}
+#db{overflow-y:auto;padding:8px 20px calc(24px + env(safe-area-inset-bottom,0px));flex:1}
+.it{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.it .th{background:var(--soft);border-radius:12px;padding:4px}.it b{display:block}.it small{color:var(--mut)}
+.q{display:flex;align-items:center;gap:8px;margin-top:4px}
+.q button{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);background:var(--card)}
+.bar{height:6px;border-radius:6px;background:var(--line);overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:var(--sage);transition:width .3s}
+.tot{display:flex;justify-content:space-between;padding:4px 0}.tot.g{font:600 22px Jost;padding:10px 0 16px}
+.f{display:grid;gap:10px}.f label{font-size:14px;color:var(--mut)}
+.f .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.f .btn{width:100%;margin:6px 0 0;text-align:center}
+dialog{border:0;border-radius:24px;padding:0;max-width:760px;width:calc(100% - 28px);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(20,5,25,.55)}
+.qv{display:grid}@media(min-width:640px){.qv{grid-template-columns:1fr 1fr}}
+.qv .art{padding:20px 10px 0}
+.qb{padding:22px;display:flex;flex-direction:column;gap:10px}
+.qb h2{font-size:38px;margin:0}.qb p{margin:0;color:var(--mut)}
+.sz{display:flex;gap:8px;flex-wrap:wrap}
+.sz button{border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:8px 14px}
+.sz button[aria-pressed="true"]{border-color:var(--rose);background:var(--soft)}
+.qp{font:600 26px Jost}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,40px);background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:999px;opacity:0;transition:.3s;z-index:60;pointer-events:none}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<header class="top"><div class="w nav">
+<a class="logo" href="#">Бузок</a>
+<nav><a href="#catalog">Каталог</a><a href="#delivery">Доставка</a><a href="#contacts">Контакти</a></nav>
+<button class="cb" id="cb" aria-label="Відкрити кошик">Кошик <b id="cc">0</b></button>
+</div></header>
+
+<div class="hero"><div class="w">
+<div>
+<h1>Квіти, які говорять замість слів</h1>
+<p>Авторські букети та композиції зі свіжих квітів. Доставка по Києву від двох годин, фото букета перед відправкою.</p>
+<a class="btn" href="#catalog">Обрати букет</a><a class="btn o" href="#delivery">Доставка</a>
+</div>
+<div class="arch" id="hero"></div>
+</div></div>
+
+<div class="w facts"><div>Доставка від 2 годин</div><div>Свіжість 7 днів або заміна</div><div>Фото букета перед відправкою</div></div>
+
+<section id="catalog"><div class="w">
+<h2>Каталог</h2>
+<div class="tools">
+<input id="s" type="search" placeholder="Знайти букет, наприклад «піони»" aria-label="Пошук">
+<select id="so" aria-label="Сортування"><option value="pop">Спершу популярні</option><option value="lo">Спершу дешевші</option><option value="hi">Спершу дорожчі</option></select>
+<div id="chips"></div>
+</div>
+<div class="grid" id="grid"></div>
+<p class="empty" id="em" hidden>Нічого не знайдено. Спробуйте інший запит або категорію.</p>
+</div></section>
+
+<section id="delivery"><div class="w">
+<h2>Доставка і оплата</h2>
+<div class="dl">
+<div><h3>По Києву</h3><p>120 грн, безкоштовно від 2000 грн. Обираєте зручний інтервал, привозимо вчасно.</p></div>
+<div><h3>Самовивіз</h3><p>Безкоштовно, вул. Прикладна, 5. Букет буде готовий за 40 хвилин.</p></div>
+<div><h3>Оплата</h3><p>Карткою онлайн або готівкою кур’єру. Для замовлення потрібні лише ім’я і телефон.</p></div>
+</div></div></section>
+
+<footer id="contacts"><div class="w">
+<div><b>Бузок</b><br>Щодня 8:00–22:00, Київ</div>
+<div><a href="tel:+380000000000">+38 000 000 00 00</a><a href="https://instagram.com/example">Instagram</a><a href="https://t.me/example">Telegram</a></div>
+<div>Демо-сайт, дані вигадані</div>
+</div></footer>
+
+<div class="ov" id="ov"></div>
+<aside id="dr" aria-label="Кошик" aria-hidden="true">
+<div class="dh"><h2>Кошик</h2><button id="dx" aria-label="Закрити кошик">✕</button></div>
+<div id="db">
+<p class="empty" id="ce">У кошику поки порожньо. Оберіть букет у каталозі.</p>
+<div id="items"></div>
+<div id="sum" hidden>
+<div class="bar"><i id="pb"></i></div><p id="pt" style="margin:0 0 10px;color:var(--mut)"></p>
+<div class="tot"><span>Букети</span><span id="t1"></span></div>
+<div class="tot"><span>Доставка</span><span id="t2"></span></div>
+<div class="tot g"><span>Разом</span><span id="t3"></span></div>
+<form class="f" id="co">
+<div><label for="n">Ім’я</label><input id="n" required autocomplete="name"></div>
+<div><label for="ph">Телефон</label><input id="ph" type="tel" required autocomplete="tel" placeholder="+380"></div>
+<div><label for="ad">Адреса доставки</label><input id="ad" required autocomplete="street-address"></div>
+<div class="two"><div><label for="dt">Дата</label><input id="dt" type="date" required></div>
+<div><label for="tm">Час</label><select id="tm"><option>10:00–13:00</option><option>13:00–16:00</option><option>16:00–19:00</option><option>19:00–22:00</option></select></div></div>
+<div><label for="nt">Текст листівки</label><textarea id="nt" rows="2" placeholder="Необов’язково"></textarea></div>
+<button class="btn" type="submit">Оформити замовлення</button>
+</form>
+</div>
+<div id="done" hidden></div>
+</div>
+</aside>
+<dialog id="qv"></dialog>
+<div id="toast" role="status"></div>
+
+<script>
+var P=[
+["Ніжність","Букети",1250,["#f4a6b8","#fbd5de","#fff7f5"],"peony","Піони, еустома, евкаліпт"],
+["Рання весна","Букети",980,["#f8d66b","#fff0a8","#ffffff"],"daisy","Ромашки, мімоза, зелень"],
+["Вечірній бузок","Букети",1450,["#a98bd6","#d7c4f0","#f4ecff"],"round","Бузок, гортензія, лізіантус"],
+["Сонячний день","Букети",890,["#ffb347","#ffd98a","#fff3d0"],"daisy","Гербери, хамелауціум"],
+["Ранкова роса","Букети",1100,["#9fd0c4","#e1f3ee","#ffffff"],"round","Еустома, матіола, рускус"],
+["Полуничний мус","Букети",1320,["#ee6f8c","#f8b9c8","#fff0f3"],"peony","Піонові троянди, піттоспорум"],
+["Лавандовий сон","Букети",1050,["#8f7bc8","#c5b8ea","#efeaff"],"round","Лаванда, статиця, ранункулюс"],
+["Літній луг","Букети",760,["#ff8f6b","#ffd166","#f7f7f7"],"daisy","Польові квіти, колосся"],
+["Червона класика","Троянди",1650,["#c0203d","#e04a65","#8e1229"],"rose","15 червоних троянд, 50 см"],
+["Рожева хмара","Троянди",2600,["#f08ba9","#f8c1d0","#d9627f"],"rose","25 рожевих троянд, 60 см"],
+["Біла чистота","Троянди",1190,["#f6f1ea","#ffffff","#e5dccf"],"rose","11 білих троянд, 60 см"],
+["Кремові кущові","Троянди",1480,["#f3d3b4","#fae8d6","#e8b88e"],"rose","Кущові троянди, зелень"],
+["Мікс 31 троянда","Троянди",3350,["#e85d75","#f6a8b6","#ffd9a8"],"rose","Три відтінки, 60 см"],
+["Коробка «Мрія»","У коробці",1380,["#f4a6b8","#fbd5de","#c8e0c2"],"peony","Кругла коробка, піони"],
+["Коробка «Мокко»","У коробці",1560,["#d9a38a","#f1d3c0","#ffffff"],"rose","Капелюшна коробка, троянди"],
+["Серце з троянд","У коробці",1890,["#d93a5c","#f08ba9","#ffffff"],"rose","Коробка-серце, 21 троянда"],
+["Міні-коробочка","У коробці",690,["#c9b3ef","#efe5ff","#ffffff"],"round","Маленький подарунок"],
+["Золота година","У коробці",1720,["#ffb347","#ffd98a","#ff8f6b"],"daisy","Гербери, соняшники"],
+["Тюльпани","Моно",1150,["#ee6f8c","#f8b9c8","#fff0f3"],"tulip","25 тюльпанів у стрічці"],
+["Гортензія","Моно",1280,["#9db8e8","#dbe6fa","#ffffff"],"round","П’ять великих суцвіть"],
+["Півонії","Моно",1980,["#f4a6b8","#fbd5de","#fff7f5"],"peony","9 півоній, сезонна ціна"],
+["Лілея","Весільні",2450,["#ffffff","#f6f1ea","#dce9d6"],"rose","Букет нареченої"],
+["Ніжна осінь","Весільні",2890,["#e29b7b","#f3cfa8","#fff0e0"],"peony","Каскадний букет"],
+["Бутоньєрка","Весільні",380,["#ffffff","#e8f0e2","#f6f1ea"],"rose","Для нареченого"]
+];
+var SZ=[["Стандарт",1],["Великий",1.3],["Преміум",1.7]],FREE=2000,FEE=120;
+var CATS=["Усі","Букети","Троянди","У коробці","Моно","Весільні"],cat="Усі",term="",sort="pop",cart={};
+var $=function(s){return document.querySelector(s)};
+function fmt(n){return n.toLocaleString("uk-UA")+" грн"}
+function pr(i,s){return Math.round(P[i][2]*SZ[s][1]/10)*10}
+try{cart=JSON.parse(localStorage.getItem("buzok-cart")||"{}")}catch(e){cart={}}
+function save(){try{localStorage.setItem("buzok-cart",JSON.stringify(cart))}catch(e){}}
+
+function bloom(x,y,r,c,t){
+  var s='<g transform="translate('+x+' '+y+')">',i;
+  if(t=="daisy"){for(i=0;i<14;i++)s+='<ellipse rx="'+r*.15+'" ry="'+r*.5+'" cy="'+-r*.5+'" fill="'+c[i%2?1:2]+'" stroke="rgba(0,0,0,.08)" transform="rotate('+i*25.7+')"/>';s+='<circle r="'+r*.24+'" fill="'+c[0]+'"/>'}
+  else if(t=="peony"||t=="round"){var n=t=="peony"?9:6;for(i=0;i<n;i++)s+='<ellipse rx="'+r*.4+'" ry="'+r*.52+'" cy="'+-r*.45+'" fill="'+c[i%2]+'" stroke="rgba(0,0,0,.08)" transform="rotate('+i*360/n+')"/>';s+='<circle r="'+r*(t=="peony"?.42:.2)+'" fill="'+c[t=="peony"?0:2]+'"/>'+(t=="peony"?'<circle r="'+r*.2+'" fill="'+c[2]+'"/>':'')}
+  else if(t=="rose"){s+='<circle r="'+r+'" fill="'+c[0]+'" stroke="rgba(0,0,0,.12)"/><circle r="'+r*.72+'" fill="'+c[1]+'" stroke="rgba(0,0,0,.12)"/><circle r="'+r*.45+'" fill="'+c[0]+'" stroke="rgba(0,0,0,.12)"/><circle r="'+r*.2+'" fill="'+c[1]+'"/>'}
+  else{s+='<path fill="'+c[0]+'" stroke="rgba(0,0,0,.1)" d="M'+-r*.8+' 0C'+-r+' '+-r*1.6+' '+-r*.4+' '+-r*1.5+' 0 '+-r*.9+'C'+r*.4+' '+-r*1.5+' '+r+' '+-r*1.6+' '+r*.8+' 0C'+r*.5+' '+r*.7+' '+-r*.5+' '+r*.7+' '+-r*.8+' 0Z"/><path fill="'+c[1]+'" d="M0 '+-r*.9+'C'+-r*.3+' '+-r*.3+' '+-r*.2+' '+r*.4+' 0 '+r*.5+'C'+r*.2+' '+r*.4+' '+r*.3+' '+-r*.3+' 0 '+-r*.9+'Z"/>'}
+  return s+'</g>'
+}
+function art(i){
+  var p=P[i],c=p[3],t=p[4],n=5+i%3,k,F=[[100,64,34],[62,88,28],[138,88,28],[84,112,25],[118,114,25],[44,118,20],[156,118,20]];
+  var s='<svg viewBox="0 0 200 240" aria-hidden="true"><circle cx="100" cy="112" r="88" fill="'+c[1]+'" opacity=".3"/>';
+  [[52,98,-40],[148,98,40],[68,66,-62],[132,66,62],[100,40,0]].forEach(function(l){s+='<ellipse cx="'+l[0]+'" cy="'+l[1]+'" rx="9" ry="25" fill="#6f9a6a" transform="rotate('+l[2]+' '+l[0]+' '+l[1]+')"/>'});
+  for(k=0;k<n;k++)s+='<path d="M100 150L'+F[k][0]+' '+F[k][1]+'" stroke="#5f8a5a" stroke-width="3"/>';
+  if(p[1]=="У коробці")s+='<rect x="48" y="132" width="104" height="80" rx="10" fill="#fff" stroke="rgba(0,0,0,.1)"/><rect x="44" y="124" width="112" height="24" rx="8" fill="'+c[0]+'"/><rect x="92" y="124" width="16" height="88" fill="rgba(255,255,255,.55)"/>';
+  else s+='<path d="M50 126L150 126L114 234L86 234Z" fill="'+(i%2?"#f4ece0":"#ecdff3")+'" stroke="rgba(0,0,0,.1)"/><path d="M50 126L100 152L150 126" fill="none" stroke="rgba(0,0,0,.12)"/><rect x="87" y="180" width="26" height="11" rx="4" fill="#c2456b"/>';
+  for(k=n-1;k>=0;k--)s+=bloom(F[k][0],F[k][1],F[k][2],k%2?[c[1],c[0],c[2]]:c,t);
+  return s+'</svg>'
+}
+function toast(m){var e=$("#toast");e.textContent=m;e.className="on";clearTimeout(toast.t);toast.t=setTimeout(function(){e.className=""},1800)}
+
+function chips(){$("#chips").innerHTML=CATS.map(function(c){return '<button aria-pressed="'+(c==cat)+'" data-c="'+c+'">'+c+'</button>'}).join("")}
+function grid(){
+  var l=P.map(function(p,i){return i}).filter(function(i){var p=P[i];return(cat=="Усі"||p[1]==cat)&&(p[0]+" "+p[5]).toLowerCase().indexOf(term)>-1});
+  if(sort=="lo")l.sort(function(a,b){return P[a][2]-P[b][2]});if(sort=="hi")l.sort(function(a,b){return P[b][2]-P[a][2]});
+  $("#em").hidden=l.length>0;
+  $("#grid").innerHTML=l.map(function(i){return '<article class="card"><button class="art" data-q="'+i+'" aria-label="Подивитись '+P[i][0]+'">'+art(i)+'</button><div class="ci"><h3>'+P[i][0]+'</h3><p>'+P[i][5]+'</p><div class="cr"><b>від '+fmt(P[i][2])+'</b><button class="add" data-a="'+i+'">У кошик</button></div></div></article>'}).join("")
+}
+function add(i,s){var k=i+"|"+(s||0);cart[k]=(cart[k]||0)+1;save();draw();toast("Додано: "+P[i][0]);var b=$("#cb");b.className="cb";void b.offsetWidth;b.className="cb pop"}
+function draw(){
+  var ks=Object.keys(cart).filter(function(k){return cart[k]>0}),n=0,sub=0;
+  $("#items").innerHTML=ks.map(function(k){var a=k.split("|"),i=+a[0],s=+a[1],q=cart[k];n+=q;sub+=q*pr(i,s);
+    return '<div class="it"><div class="th">'+art(i)+'</div><div><b>'+P[i][0]+'</b><small>'+SZ[s][0]+', '+fmt(pr(i,s))+'</small><div class="q"><button data-d="-1" data-k="'+k+'" aria-label="Менше">−</button><span>'+q+'</span><button data-d="1" data-k="'+k+'" aria-label="Більше">+</button></div></div><b>'+fmt(q*pr(i,s))+'</b></div>'}).join("");
+  $("#cc").textContent=n;$("#ce").hidden=n>0;$("#sum").hidden=!n;
+  var fee=!n||sub>=FREE?0:FEE;
+  $("#t1").textContent=fmt(sub);$("#t2").textContent=fee?fmt(fee):"безкоштовно";$("#t3").textContent=fmt(sub+fee);
+  $("#pb").style.width=Math.min(100,sub/FREE*100)+"%";
+  $("#pt").textContent=sub>=FREE?"Доставка безкоштовна":"До безкоштовної доставки ще "+fmt(FREE-sub)
+}
+function open(o){$("#dr").className=o?"on":"";$("#ov").className=o?"ov on":"ov";$("#dr").setAttribute("aria-hidden",!o);if(o){$("#done").hidden=true;draw()}}
+function qv(i,s){
+  var d=$("#qv");d.innerHTML='<div class="qv"><div class="art">'+art(i)+'</div><div class="qb"><h2>'+P[i][0]+'</h2><p>'+P[i][5]+'</p><div class="sz">'+SZ.map(function(z,j){return '<button aria-pressed="'+(j==s)+'" data-s="'+j+'">'+z[0]+'</button>'}).join("")+'</div><div class="qp">'+fmt(pr(i,s))+'</div><button class="btn" data-ad>Додати в кошик</button><button class="btn o" style="margin:0" data-x>Закрити</button></div></div>';
+  d.dataset.i=i;d.dataset.s=s;if(!d.open)d.showModal()
+}
+$("#hero").innerHTML=art(5);
+chips();grid();draw();
+$("#chips").onclick=function(e){var c=e.target.dataset.c;if(c){cat=c;chips();grid()}};
+$("#s").oninput=function(e){term=e.target.value.trim().toLowerCase();grid()};
+$("#so").onchange=function(e){sort=e.target.value;grid()};
+$("#grid").onclick=function(e){var a=e.target.closest("[data-a]"),q=e.target.closest("[data-q]");if(a)add(+a.dataset.a,0);else if(q)qv(+q.dataset.q,0)};
+$("#qv").onclick=function(e){var d=this,t=e.target;if(t.dataset.s!==undefined)qv(+d.dataset.i,+t.dataset.s);else if(t.hasAttribute("data-ad")){add(+d.dataset.i,+d.dataset.s);d.close()}else if(t.hasAttribute("data-x")||t===d)d.close()};
+$("#cb").onclick=function(){open(true)};$("#dx").onclick=$("#ov").onclick=function(){open(false)};
+$("#items").onclick=function(e){var k=e.target.dataset.k;if(k){cart[k]+=+e.target.dataset.d;if(cart[k]<1)delete cart[k];save();draw()}};
+document.onkeydown=function(e){if(e.key=="Escape")open(false)};
+$("#dt").min=new Date().toISOString().slice(0,10);
+$("#co").onsubmit=function(e){
+  e.preventDefault();if(!this.reportValidity())return;
+  var L=[],sub=0,ks=Object.keys(cart);
+  ks.forEach(function(k){var a=k.split("|"),i=+a[0],s=+a[1];sub+=cart[k]*pr(i,s);L.push(P[i][0]+" ("+SZ[s][0]+") × "+cart[k])});
+  var fee=sub>=FREE?0:FEE,no=String(Math.floor(1000+Math.random()*9000));
+  var tx="Замовлення №"+no+"\n"+L.join("\n")+"\nРазом: "+fmt(sub+fee)+"\n"+$("#n").value+", "+$("#ph").value+"\n"+$("#ad").value+"\n"+$("#dt").value+", "+$("#tm").value+($("#nt").value?"\nЛистівка: "+$("#nt").value:"");
+  $("#done").innerHTML='<h2 style="margin-top:20px">Дякуємо, '+$("#n").value.replace(/</g,"")+'!</h2><p>Замовлення №'+no+' прийнято. Ми зателефонуємо за номером '+$("#ph").value.replace(/</g,"")+' для підтвердження.</p><a class="btn" target="_blank" rel="noopener" href="https://t.me/share/url?url=%20&text='+encodeURIComponent(tx)+'">Надіслати в Telegram</a>';
+  $("#done").hidden=false;$("#sum").hidden=true;$("#items").innerHTML="";$("#ce").hidden=true;cart={};save();$("#cc").textContent=0;this.reset()
+};
+</script>
+</body>
+</html>
